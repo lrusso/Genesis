@@ -7,16 +7,6 @@ A Sega Genesis and 32x emulator with mobile compatibility designed for running i
 - [Genesis emulator](https://lrusso.github.io/Genesis/Genesis.htm)
 - [Demo booting a sample game](https://lrusso.github.io/Genesis/Genesis.htm?demo)
 
-## Screenshots:
-
-![alt screenshot1](https://lrusso.github.io/Genesis/SCREENSHOT1.jpg)
-
-![alt screenshot2](https://lrusso.github.io/Genesis/SCREENSHOT2.jpg)
-
-![alt screenshot3](https://lrusso.github.io/Genesis/SCREENSHOT3.jpg)
-
-![alt screenshot4](https://lrusso.github.io/Genesis/SCREENSHOT4.jpg)
-
 ## How to use it:
 
 Examples of loading local and online files can be found [here](https://github.com/lrusso/Genesis/blob/main/Genesis.htm#L166-L218) and [here](https://github.com/lrusso/Genesis/blob/main/Genesis.htm#L249-L296).
